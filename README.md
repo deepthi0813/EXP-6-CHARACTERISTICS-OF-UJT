@@ -24,7 +24,7 @@ The emitter characteristic is plotted between emitter voltage VE and emitter cur
  <img width="881" height="425" alt="Screenshot 2026-12-08 112441" src="https://github.com/user-attachments/assets/7457ab55-4fa0-4b20-86ce-8b7a4ff16364" />
 <img width="872" height="417" alt="Screenshot 2026-12-08 112512" src="https://github.com/user-attachments/assets/28e36ddb-2a1b-4a20-a7c7-7bab9eeb1033" />
 
-Reference model graph from the supplied record.
+
 7. PROCEDURE
 1. Set up the circuit as shown in the circuit diagram.
 2. Give the power supply.
